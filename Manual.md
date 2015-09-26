@@ -1,12 +1,3 @@
-Find Unused Files
----
-Standalone Application (EXE) & Visual Studio Plug-in (VSIX)
-
-
-Helps find and eliminate unused files in projects.
-Files can be of any type, but will most likely be images that you wish to remove from a website project.
-
-
 How it works
 ---
 1. Enter a valid Regexp in the (Search for files) textbox
