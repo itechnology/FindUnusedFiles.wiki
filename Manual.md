@@ -56,13 +56,13 @@ Like this the application can be integrated with other IDE's like Visual Studio,
 
 Example
 ---
-1. Find all instances of images inside .css files in c:\temp\myproject, and show which are not used.
+Find all instances of images inside .css files in c:\temp\myproject, and show which are not used.
 
-    FindUnusedFiles.exe -p "c:\temp\myproject" -r 0 -f "\.(gif|jpg|jpeg|png|bmp)$" -i "\.(css)$"
+`FindUnusedFiles.exe -p "c:\temp\myproject" -r 0 -f "\.(gif|jpg|jpeg|png|bmp)$" -i "\.(css)$"`
 
-2. Toggle registration of shell extension so you can launch the application by right-clicking a folder in the windows explorer
+Toggle registration of shell extension so you can launch the application by right-clicking a folder in the windows explorer
 
-    FindUnusedFiles.exe -s t
+`FindUnusedFiles.exe -s t`
 
 
 Notes
